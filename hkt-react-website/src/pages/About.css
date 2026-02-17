@@ -1,0 +1,246 @@
+/* Page Hero */
+.page-hero {
+  background: linear-gradient(rgba(11, 37, 69, 0.8), rgba(11, 37, 69, 0.8)),
+    url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=2070&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+.breadcrumb {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Vision Section */
+.vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.eyebrow {
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.vision-title {
+  font-size: 2.2rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.vision-text {
+  margin-bottom: 20px;
+  line-height: 1.8;
+  color: var(--text-grey);
+}
+
+.vision-image {
+  border-radius: 8px;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Values */
+.values-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.value-box {
+  background: var(--bg-off-white);
+  padding: 40px 30px;
+  text-align: center;
+  border-bottom: 3px solid var(--accent-color);
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.value-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.value-box h3 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.value-box p {
+  color: var(--text-grey);
+  font-size: 0.95rem;
+}
+
+/* Why HKT */
+.why-wrapper {
+  background: var(--primary-color);
+  color: white;
+  padding: 80px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 60px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: normal;
+}
+
+.usp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.usp-item h3 {
+  color: var(--accent-color);
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.usp-item p {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+/* Team */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.team-card {
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+}
+
+.team-img {
+  height: 350px;
+  background: #ddd;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.team-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover .team-img img {
+  transform: scale(1.05);
+}
+
+.team-card h3 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+.team-role {
+  color: var(--accent-color);
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.team-bio {
+  font-size: 0.95rem;
+  color: var(--text-grey);
+  margin-top: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 968px) {
+  .page-hero {
+    height: 300px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .vision-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .values-list {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .usp-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .team-img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .page-hero {
+    height: 250px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .vision-title {
+    font-size: 1.8rem;
+  }
+
+  .usp-grid {
+    grid-template-columns: 1fr;
+  }
+}
