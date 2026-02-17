@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/HKT/static/css/main.162c186d.css",
+    "main.js": "/HKT/static/js/main.ebda316a.js",
+    "index.html": "/HKT/index.html",
+    "main.162c186d.css.map": "/HKT/static/css/main.162c186d.css.map",
+    "main.ebda316a.js.map": "/HKT/static/js/main.ebda316a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.162c186d.css",
+    "static/js/main.ebda316a.js"
+  ]
+}

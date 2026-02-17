@@ -1,0 +1,155 @@
+/* =========================================
+   CSS VARIABLES & RESET
+   ========================================= */
+:root {
+  /* HKT Brand Colors */
+  --primary-color: #4a2522; /* Deep Brown/Burgundy */
+  --accent-color: #cfa046;  /* Gold */
+  --text-dark: #2a2a2a;
+  --text-light: #fdfdfd;
+  --text-grey: #666666;
+  --bg-light: #ffffff;
+  --bg-off-white: #faf9f6;
+  --transition: all 0.3s ease;
+  --container-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Garamond', 'Georgia', 'Times New Roman', serif;
+}
+
+body {
+  line-height: 1.6;
+  color: var(--text-dark);
+  overflow-x: hidden;
+  background-color: var(--bg-light);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================================
+   UTILITIES
+   ========================================= */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.bg-light {
+  background-color: var(--bg-off-white);
+}
+
+.bg-dark {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+  font-size: 2.8rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+  font-weight: normal;
+}
+
+.section-header h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 2px;
+  background: var(--accent-color);
+  margin: 15px auto 0;
+}
+
+.section-header p {
+  color: var(--text-grey);
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: var(--primary-color);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border: 2px solid var(--primary-color);
+  cursor: pointer;
+  font-size: 0.9rem;
+  border-radius: 0;
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--primary-color);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--primary-color);
+}
+
+.btn-gold {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: white;
+}
+
+.btn-gold:hover {
+  background: #b08635;
+  border-color: #b08635;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 768px) {
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+}
